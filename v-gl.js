@@ -1,6 +1,6 @@
-(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"gl",name:"GL",car:"LG",memi:"글로리_LG",via:"구글 시트",asOf:"2026-12-01",note:"표에 없는 색상은 재고 없음. '여유'는 넉넉하다는 표시",raw:`
+(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"gl",name:"GL",car:"LG",memi:"글로리_LG",via:"구글 시트",asOf:"2026-12-02",note:"표에 없는 색상은 재고 없음. '여유'는 넉넉하다는 표시",raw:`
 #S26|256
-S942-256|화이트|6
+S942-256|화이트|5
 #S26+|256
 S947-256|블랙|7
 S947-256|블루|7
@@ -56,16 +56,16 @@ UIP18PR-256|버건디|입고예정
 UIP18PR-256|블랙|입고예정
 UIP18PR-256|실버|입고예정
 #아이폰18 PRO|512
-UIP18PR-512|실버|입고예정
+UIP18PR-512|실버|5
 #아이폰18 PRO MAX|256
 UIP18PM-256|블루|1
 UIP18PM-256|블랙|3
 #아이폰17-NP 출고가 인상모델|256
-UIP17-256-NP|퍼플|입고예정
+UIP17-256-NP|퍼플|3
 UIP17-256-NP|블루|3
-UIP17-256-NP|블랙|6
-UIP17-256-NP|그린|1
-UIP17-256-NP|화이트|3
+UIP17-256-NP|블랙|여유
+UIP17-256-NP|그린|2
+UIP17-256-NP|화이트|6
 #아이폰 AIR|512
 UIPA-512|블랙|여유
 UIPA-512|화이트|6
