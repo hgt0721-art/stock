@@ -1,4 +1,4 @@
-(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"yuntel",name:"윤텔(렉스턴)",car:"SK",memi:"윤텔_SK(렉스턴)",via:"구글 시트",asOf:"2026-12-17T16:12:00+09:00",raw:`
+(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"yuntel",name:"윤텔(렉스턴)",car:"SK",memi:"윤텔_SK(렉스턴)",via:"구글 시트",asOf:"2026-12-18T11:13:00+09:00",raw:`
 #아이폰15 프로|256
 IP15P_256GBL|파랑|소진
 #아이폰16|256
@@ -57,7 +57,7 @@ IP18P_256GC|버건디|9
 #아이폰18프로|512
 IP18P_512GB|블랙|2
 IP18P_512GG|실버|1
-IP18P_512GBL|글레이셔|1
+IP18P_512GBL|글레이셔|소진
 IP18P_512GC|버건디|1
 #아이폰18프로맥스|256
 IP18PM_256GB|블랙|소진
@@ -77,7 +77,7 @@ IP_DUO_512GN|나이트스카이|1
 #갤럭시 A17|128
 SM-A175N|블랙|40
 SM-A175NA|그레이|30
-SM-A175NB|라이트블루|5
+SM-A175NB|라이트블루|2
 #갤럭시 S25|256
 SM-S931N|실버|소진
 SM-S931NB|아이스블루|1
@@ -120,9 +120,9 @@ SM-S947N_512GV|바이올렛|소진
 SM-S947N_512GB|블루|5
 #갤럭시 S26 울트라|256
 SM-S948N|블랙|소진
-SM-S948NW|화이트|26
-SM-S948NV|바이올렛|39
-SM-S948NB|블루|43
+SM-S948NW|화이트|10
+SM-S948NV|바이올렛|10
+SM-S948NB|블루|15
 #갤럭시 S26 울트라|512
 SM-S948N_512G|블랙|소진
 SM-S948N_512GW|화이트|소진
