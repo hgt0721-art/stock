@@ -1,4 +1,4 @@
-(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"yuntel",name:"윤텔(렉스턴)",car:"SK",memi:"윤텔_SK(렉스턴)",via:"구글 시트",asOf:"2026-12-18T11:13:00+09:00",raw:`
+(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"yuntel",name:"윤텔(렉스턴)",car:"SK",memi:"윤텔_SK(렉스턴)",via:"구글 시트",asOf:"2026-12-19T10:31:00+09:00",raw:`
 #아이폰15 프로|256
 IP15P_256GBL|파랑|소진
 #아이폰16|256
@@ -77,7 +77,7 @@ IP_DUO_512GN|나이트스카이|1
 #갤럭시 A17|128
 SM-A175N|블랙|40
 SM-A175NA|그레이|30
-SM-A175NB|라이트블루|2
+SM-A175NB|라이트블루|소진
 #갤럭시 S25|256
 SM-S931N|실버|소진
 SM-S931NB|아이스블루|1
