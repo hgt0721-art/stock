@@ -1,38 +1,35 @@
-(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"mainsk",name:"메인SK",car:"SK",memi:"SK-메인",via:"카톡 그림(FM 재고공지방)",asOf:"2026-12-18",note:"수량 대신 여유·소량·극소량으로 공지",raw:`
+(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"mainsk",name:"메인SK",car:"SK",memi:"SK-메인",via:"카톡 그림(FM 재고공지방)",asOf:"2026-12-21",note:"수량 대신 여유·소량·극소량으로 공지",raw:`
 #S26|
 SM-S942N|블랙|극소량
-SM-S942N|화이트|극소량
 #S26 NEW (출고가 인상)|
 SM-S942N_NEW|블랙|소량
 SM-S942N_NEW|블루|소량
 SM-S942N_NEW|화이트|소량
 SM-S942N_NEW|바이올렛|소량
 #S26U|
-SM-S948N|블루|극소량
 SM-S948N|바이올렛|극소량
 #S26U NEW (출고가 인상)|
-SM-S948N_NEW|블랙|소량
+SM-S948N_NEW|블랙|극소량
 SM-S948N_NEW|화이트|극소량
-SM-S948N_NEW|바이올렛|소량
+SM-S948N_NEW|바이올렛|극소량
 #S25|
 SM-S931N|실버|극소량
-SM-S931N|라이트블루|극소량
 #S25울트라|
 SM-S938N|검정|여유
 SM-S938N|파랑|여유
 SM-S938N|화이트|소량
 SM-S938N|티타늄|여유
 #Z플립8|
-SM-F776N|검정|소량
-SM-F776N|라이트핑크|여유
+SM-F776N|검정|극소량
+SM-F776N|라이트핑크|극소량
 SM-F776N|화이트|소량
 #Z플립8|512
 SM-F776N_512G|검정|극소량
 SM-F776N_512G|라이트핑크|극소량
 #Z폴드8|
-SM-F971N|검정|소량
+SM-F971N|검정|여유
 SM-F971N|라이트퍼플|극소량
-SM-F971N|화이트|소량
+SM-F971N|화이트|여유
 #Z폴드8 울트라|
 SM-F976N|검정|소량
 SM-F976N|바이올렛|소량
@@ -45,16 +42,17 @@ SM-A185N|검정|여유
 SM-A185N|라이트 블루|여유
 SM-A185N|실버|여유
 #A17 (실접수건만 배정 가능)|
-SM-A175N|검정|극소량
-SM-A175N|회색|극소량
+SM-A175N|검정|소진
+SM-A175N|회색|소진
 #Z플립7 (DP폰)|
 SM-F766N|다크블루|소량
 #Z폴드7 (DP폰)|
 SM-F966N|다크블루|소량
 #아이폰18프로|256
-IP18P_256GB|검정|소량
-IP18P_256GG|회색|소량
+IP18P_256GB|검정|극소량
+IP18P_256GG|회색|극소량
 IP18P_256GBL|파랑|소량
+IP18P_256GC|레드|극소량
 #아이폰18프로맥스|256
 IP18PM_256GB|검정|소량
 IP18PM_256GG|회색|극소량
@@ -89,6 +87,6 @@ IPA_1TBL|파랑|극소량
 IPA_1TGL|금색|극소량
 IPA_1TGW|화이트|극소량
 #스마트폴더2|
-AT-M140S|검정|극소량
+AT-M140S|검정|소량
 AT-M140SW|화이트|극소량
 `});
