@@ -1,4 +1,4 @@
-(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"yuntel",name:"윤텔(렉스턴)",car:"SK",memi:"윤텔_SK(렉스턴)",via:"구글 시트",asOf:"2026-12-22T10:13:00+09:00",raw:`
+(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"yuntel",name:"윤텔(렉스턴)",car:"SK",memi:"윤텔_SK(렉스턴)",via:"구글 시트",asOf:"2026-12-23T10:55:00+09:00",raw:`
 #아이폰15 프로|256
 IP15P_256GBL|파랑|소진
 #아이폰16|256
@@ -92,7 +92,7 @@ SM-S942NW|화이트|소진
 SM-S942NV|바이올렛|소진
 SM-S942NB|블루|10
 #갤럭시 S26_NEW|256
-SM-S942N_NEW|블랙|6
+SM-S942N_NEW|블랙|소진
 SM-S942NW_NEW|화이트|12
 SM-S942NV_NEW|바이올렛|13
 SM-S942NB_NEW|블루|15
@@ -130,8 +130,8 @@ SM-F776N_512G|블랙|16
 SM-F776N_512GW|화이트|12
 SM-F776N_512GP|핑크|3
 #갤럭시 Z 폴드8 와이드|256
-SM-F971N|블랙|20
-SM-F971NW|화이트|15
+SM-F971N|블랙|15
+SM-F971NW|화이트|11
 SM-F971NV|라이트퍼플|46
 #갤럭시 Z 폴드8 와이드|512
 SM-F971N_512G|블랙|2
