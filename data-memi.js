@@ -1,4 +1,4 @@
-window.STOCK_MEMI={asOf:"2026-12-24T11:32:00+09:00",total:797,raw:`
+window.STOCK_MEMI={asOf:"2026-12-25T11:31:00+09:00",total:797,raw:`
 @KG모빌리언스_LG
 #K3920
 (PRODUCT)RED>프로_전농동_우석:1
