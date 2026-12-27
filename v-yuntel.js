@@ -1,4 +1,4 @@
-(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"yuntel",name:"윤텔(렉스턴)",car:"SK",memi:"윤텔_SK(렉스턴)",via:"구글 시트",asOf:"2026-12-26T11:10:00+09:00",raw:`
+(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"yuntel",name:"윤텔(렉스턴)",car:"SK",memi:"윤텔_SK(렉스턴)",via:"구글 시트",asOf:"2026-12-27T11:22:00+09:00",raw:`
 #아이폰15 프로|256
 IP15P_256GBL|파랑|소진
 #아이폰16|256
@@ -108,7 +108,7 @@ SM-S947NV|바이올렛|소진
 SM-S947NB|블루|소진
 #갤럭시 S26 플러스|512
 SM-S947N_512G|블랙|소진
-SM-S947N_512GW|화이트|5
+SM-S947N_512GW|화이트|소진
 SM-S947N_512GV|바이올렛|소진
 SM-S947N_512GB|블루|소진
 #갤럭시 S26 울트라|256
