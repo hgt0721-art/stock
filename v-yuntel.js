@@ -1,4 +1,4 @@
-(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"yuntel",name:"윤텔(렉스턴)",car:"SK",memi:"윤텔_SK(렉스턴)",via:"구글 시트",asOf:"2026-12-27T11:22:00+09:00",raw:`
+(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"yuntel",name:"윤텔(렉스턴)",car:"SK",memi:"윤텔_SK(렉스턴)",via:"구글 시트",asOf:"2026-12-28T11:28:00+09:00",raw:`
 #아이폰15 프로|256
 IP15P_256GBL|파랑|소진
 #아이폰16|256
@@ -6,7 +6,7 @@ IP16_256GB|블랙|2
 IP16_256GBL|울트라마린|15
 IP16_256GGR|틸|3
 IP16_256GPK|핑크|1
-IP16_256GW|화이트|2
+IP16_256GW|화이트|1
 #아이폰16프로|128
 IP16P_128GS|데저트|63
 #아이폰17|256
@@ -43,7 +43,7 @@ IPA_256GGL|골드|소진
 #아이폰에어|1T
 IPA_1TBL|블루|1
 #아이폰18프로|256
-IP18P_256GB|블랙|2
+IP18P_256GB|블랙|소진
 IP18P_256GG|실버|10
 IP18P_256GBL|글레이셔|6
 IP18P_256GC|버건디|7
