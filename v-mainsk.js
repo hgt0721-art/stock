@@ -1,4 +1,4 @@
-(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"mainsk",name:"메인SK",car:"SK",memi:"SK-메인",via:"카톡 그림(FM 재고공지방)",asOf:"2026-12-29",note:"수량 대신 여유·소량·극소량으로 공지",raw:`
+(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"mainsk",name:"메인SK",car:"SK",memi:"SK-메인",via:"카톡 그림(FM 재고공지방)",asOf:"2026-12-30",note:"수량 대신 여유·소량·극소량으로 공지",raw:`
 #S26 NEW (출고가 인상)|
 SM-S942N_NEW|블랙|소량
 SM-S942N_NEW|블루|소량
@@ -19,6 +19,7 @@ SM-F776N_512G|검정|극소량
 SM-F776N_512G|라이트핑크|극소량
 #Z폴드8|
 SM-F971N|검정|소량
+SM-F971N|바이올렛|소량
 SM-F971N|화이트|소량
 #Z폴드8 울트라|
 SM-F976N|검정|극소량
