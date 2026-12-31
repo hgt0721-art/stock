@@ -1,7 +1,7 @@
-(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"mainsk",name:"메인SK",car:"SK",memi:"SK-메인",via:"카톡 그림(FM 재고공지방)",asOf:"2026-12-30",note:"수량 대신 여유·소량·극소량으로 공지",raw:`
+(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"mainsk",name:"메인SK",car:"SK",memi:"SK-메인",via:"카톡 그림(FM 재고공지방)",asOf:"2026-12-31",note:"수량 대신 여유·소량·극소량으로 공지",raw:`
 #S26 NEW (출고가 인상)|
 SM-S942N_NEW|블랙|소량
-SM-S942N_NEW|블루|소량
+SM-S942N_NEW|블루|극소량
 SM-S942N_NEW|화이트|소량
 SM-S942N_NEW|바이올렛|소량
 #S25|
@@ -37,8 +37,7 @@ SM-F766N|다크블루|소량
 SM-F966N|다크블루|소량
 #아이폰18프로|256
 IP18P_256GB|검정|극소량
-IP18P_256GG|회색|극소량
-IP18P_256GBL|파랑|소량
+IP18P_256GBL|파랑|극소량
 #아이폰18프로맥스|256
 IP18PM_256GB|검정|극소량
 IP18PM_256GG|회색|극소량
