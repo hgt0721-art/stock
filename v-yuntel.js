@@ -1,4 +1,4 @@
-(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"yuntel",name:"윤텔(렉스턴)",car:"SK",memi:"윤텔_SK(렉스턴)",via:"구글 시트",asOf:"2026-12-30T11:00:00+09:00",raw:`
+(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"yuntel",name:"윤텔(렉스턴)",car:"SK",memi:"윤텔_SK(렉스턴)",via:"구글 시트",asOf:"2026-12-31T11:22:09+09:00",raw:`
 #아이폰15 프로|256
 IP15P_256GBL|파랑|소진
 #아이폰16|256
@@ -114,7 +114,7 @@ SM-S947N_512GB|블루|소진
 #갤럭시 S26 울트라|256
 SM-S948N|블랙|소진
 SM-S948NW|화이트|소진
-SM-S948NV|바이올렛|4
+SM-S948NV|바이올렛|소진
 SM-S948NB|블루|10
 #갤럭시 S26 울트라|512
 SM-S948N_512G|블랙|소진
@@ -123,7 +123,7 @@ SM-S948N_512GV|바이올렛|소진
 SM-S948N_512GB|블루|소진
 #갤럭시 Z 플립8|256
 SM-F776N|블랙|12
-SM-F776NW|화이트|1
+SM-F776NW|화이트|소진
 SM-F776NP|핑크|14
 #갤럭시 Z 플립8|512
 SM-F776N_512G|블랙|16

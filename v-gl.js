@@ -1,6 +1,6 @@
-(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"gl",name:"GL",car:"LG",memi:"글로리_LG",via:"구글 시트",asOf:"2026-12-30",note:"표에 없는 색상은 재고 없음. '여유'는 넉넉하다는 표시",raw:`
+(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"gl",name:"GL",car:"LG",memi:"글로리_LG",via:"구글 시트",asOf:"2026-12-31",note:"표에 없는 색상은 재고 없음. '여유'는 넉넉하다는 표시",raw:`
 #S26 (구 단말)|256
-S942-256|블루|6
+S942-256|블루|2
 S942-256|화이트|여유
 #S26+ (구 단말)|256
 S947-256|블랙|2
@@ -57,11 +57,9 @@ UIP18PR-256|블랙|여유
 UIP18PR-256|실버|여유
 #아이폰18 PRO MAX|256
 UIP18PM-256|블루|4
-UIP18PM-256|버건디|6
+UIP18PM-256|버건디|5
 UIP18PM-256|블랙|2
 UIP18PM-256|실버|3
-#아이폰17-NP 출고가 인상모델|256
-UIP17-256-NP|블랙|박스훼손1
 #아이폰 AIR|512
 UIPA-512|골드|여유
 UIPA-512|블루|여유
