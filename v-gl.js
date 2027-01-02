@@ -1,7 +1,6 @@
-(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"gl",name:"GL",car:"LG",memi:"글로리_LG",via:"구글 시트",asOf:"2027-01-01",note:"표에 없는 색상은 재고 없음. '여유'는 넉넉하다는 표시",raw:`
+(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"gl",name:"GL",car:"LG",memi:"글로리_LG",via:"구글 시트",asOf:"2027-01-02",note:"표에 없는 색상은 재고 없음. '여유'는 넉넉하다는 표시",raw:`
 #S26 (구 단말)|256
-S942-256|블루|1
-S942-256|화이트|여유
+S942-256|화이트|9
 #S26+ (구 단말)|256
 S947-256|블랙|2
 S947-256|블루|7
@@ -78,7 +77,7 @@ UIP17PM-256|오렌지|3
 #아이폰16|256
 UIP16-256|블루|7
 UIP16-256|그린|5
-UIP16-256|핑크|4
+UIP16-256|핑크|3
 #아이폰16+|128
 UIP16PL-128|블랙|2
 #아이폰15 PRO MAX|256

@@ -1,4 +1,4 @@
-window.STOCK_MEMI={asOf:"2027-01-01T11:35:00+09:00",total:769,raw:`
+window.STOCK_MEMI={asOf:"2027-01-02T11:33:00+09:00",total:769,raw:`
 @KG모빌리언스_LG
 #U2920
 usim>프로_전농동_우석:1

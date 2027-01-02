@@ -1,8 +1,8 @@
-(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"jun",name:"준플러스",car:"KT",via:"구글 시트(KT 플래닛스퀘어 재고표)",asOf:"2027-01-01T11:37:00+09:00",note:"DP는 전시폰. MNP전용 표시는 MNP 유형만 배정",raw:`
+(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"jun",name:"준플러스",car:"KT",via:"구글 시트(KT 플래닛스퀘어 재고표)",asOf:"2027-01-02T11:33:00+09:00",note:"DP는 전시폰. MNP전용 표시는 MNP 유형만 배정",raw:`
 #DP-A급_S25울트라|
 DP-A_SM-S938|블루|32
 #DP-A급_S25엣지|
-DP-A_SM-S937|실버|179
+DP-A_SM-S937|실버|176
 #DP-A급_S25FE|
 DP-A_SM-S731|네이비|87
 #DP-B급_S25엣지|
@@ -25,8 +25,9 @@ DP-C_SM-F966|블루|13
 DP-C_SM-F766|블루|12
 #워치8 일반 40MM|
 SM-L325|그라파이트|3
-SM-L325|실버|1
+SM-L325|실버|2
 #워치8 일반 44MM|
+SM-L335|그라파이트|1
 SM-L335|실버|9
 #워치8 클래식 46MM|
 SM-L505|화이트|1
@@ -59,7 +60,7 @@ AIP18P-256|블루|5
 AIP18P-256|버건디|7
 #아18프로512|512
 AIP18P-512|블랙|8
-AIP18P-512|실버|3
+AIP18P-512|실버|2
 AIP18P-512|버건디|4
 #아18프맥512|512
 AIP18PM-512|블루|1
@@ -79,8 +80,8 @@ SM-S741|그린|20
 SM-S741|바이올렛|20
 #S25엣지|
 SM-S937|블랙|3
-SM-S937|블루|15
-SM-S937|실버|12
+SM-S937|블루|14
+SM-S937|실버|10
 #S26일반|
 SM-S942|블랙|18
 SM-S942|블루|73
