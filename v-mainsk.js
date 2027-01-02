@@ -1,4 +1,4 @@
-(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"mainsk",name:"메인SK",car:"SK",memi:"SK-메인",via:"카톡 그림(FM 재고공지방)",asOf:"2026-12-31",note:"수량 대신 여유·소량·극소량으로 공지",raw:`
+(window.STOCK_VENDORS=window.STOCK_VENDORS||[]).push({id:"mainsk",name:"메인SK",car:"SK",memi:"SK-메인",via:"카톡 그림(FM 재고공지방)",asOf:"2027-01-02",note:"수량 대신 여유·소량·극소량으로 공지",raw:`
 #S26 NEW (출고가 인상)|
 SM-S942N_NEW|블랙|소량
 SM-S942N_NEW|블루|극소량
@@ -12,25 +12,28 @@ SM-S938N|파랑|여유
 SM-S938N|화이트|소량
 SM-S938N|티타늄|여유
 #Z플립8|
-SM-F776N|라이트핑크|소량
+SM-F776N|검정|극소량
+SM-F776N|라이트핑크|여유
 SM-F776N|화이트|극소량
 #Z플립8|512
 SM-F776N_512G|검정|극소량
 SM-F776N_512G|라이트핑크|극소량
 #Z폴드8|
 SM-F971N|검정|소량
-SM-F971N|바이올렛|소량
+SM-F971N|라이트퍼플|소량
 SM-F971N|화이트|소량
 #Z폴드8 울트라|
 SM-F976N|검정|극소량
 SM-F976N|바이올렛|극소량
-SM-F976N|화이트|소량
+SM-F976N|화이트|극소량
 #Z폴드8 울트라|512
 SM-F976N_512G|화이트|극소량
 #A18|
 SM-A185N|검정|여유
 SM-A185N|라이트 블루|여유
 SM-A185N|실버|여유
+#ZEM폰 포켓몬 파이리 에디션|
+SM-A185N_ZEM|라이트 블루|소량
 #Z플립7 (DP폰)|
 SM-F766N|다크블루|소량
 #Z폴드7 (DP폰)|
